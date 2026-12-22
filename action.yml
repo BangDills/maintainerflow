@@ -1,0 +1,14 @@
+name: MaintainerFlow
+description: Triage issues and check release readiness with no third-party dependencies.
+author: Ellie Ramirez
+inputs:
+  command:
+    description: triage or release-check
+    required: true
+    default: triage
+runs:
+  using: node20
+  main: dist/index.mjs
+branding:
+  icon: check-circle
+  color: blue
