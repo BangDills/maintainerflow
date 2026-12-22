@@ -1,10 +1,10 @@
 name: MaintainerFlow
-description: Triage issues and check release readiness with no third-party dependencies.
-author: Ellie Ramirez
+description: Deterministic issue triage and release readiness checks for open-source maintainers.
+author: BangDills
 inputs:
   command:
-    description: triage or release-check
-    required: true
+    description: Use triage or release-check.
+    required: false
     default: triage
 runs:
   using: node20
