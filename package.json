@@ -1,0 +1,11 @@
+{
+  "name": "maintainerflow",
+  "version": "0.1.0",
+  "description": "A dependency-free GitHub Action and CLI for calmer issue triage and release readiness.",
+  "type": "module",
+  "bin": { "maintainerflow": "src/cli.mjs" },
+  "scripts": { "test": "node --test", "lint": "node --check src/*.mjs" },
+  "keywords": ["github-action", "maintainers", "open-source", "release", "triage" ],
+  "license": "MIT",
+  "engines": { "node": ">=20" }
+}
