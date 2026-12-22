@@ -15,7 +15,7 @@ if (command === 'release-check') {
   console.log(JSON.stringify(result, null, 2));
   if (!result.ok) process.exit(1);
 } else {
-  const issue = event.issue;
+  const issue = event.issue || event.pull_request;
   if (!issue?.number || !event.repository?.owner?.login || !event.repository?.name) {
     console.log('MaintainerFlow: no issue or pull_request event; nothing to triage.');
     process.exit(0);
