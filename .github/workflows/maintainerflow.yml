@@ -15,6 +15,6 @@ jobs:
   triage:
     runs-on: ubuntu-latest
     steps:
-      - uses: BangDills/maintainerflow@v0.1.0
+      - uses: BangDills/maintainerflow@main
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
