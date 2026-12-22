@@ -20,7 +20,7 @@ if (command === 'release-check') {
     console.log('MaintainerFlow: no issue or pull_request event; nothing to triage.');
     process.exit(0);
   }
-  const result = triageIssue(issue, { labelPrefix: process.env.MAINTAINERFLOW_LABEL_PREFIX || '' });
+  const result = triageIssue({ ...issue, pull_request: event.pull_request ? issue : issue.pull_request }, { labelPrefix: process.env.MAINTAINERFLOW_LABEL_PREFIX || '' });
   const dryRun = process.env.MAINTAINERFLOW_DRY_RUN === 'true';
   console.log(`MaintainerFlow: ${result.priority} priority -> ${result.labels.join(', ')}`);
   if (dryRun || !process.env.GITHUB_TOKEN) process.exit(0);
