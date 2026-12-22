@@ -31,7 +31,7 @@ Issues and pull requests are welcome. Every behavior change should include a foc
 ## Minimal workflow
 
 ```yaml
-- uses: EllieRamirez/maintainerflow@v0.1.0
+- uses: EllieRamirez/maintainerflow@main
   env:
     GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
